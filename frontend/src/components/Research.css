@@ -1,0 +1,51 @@
+.research-section {
+  background: #FFFFFF;
+}
+
+.research-list {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.research-item {
+  border-left: 1px solid #000000;
+  padding-left: 24px;
+  transition: border-color 0.3s ease;
+}
+
+.research-item:hover {
+  border-left: 2px solid #000000;
+}
+
+.research-item-title {
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  color: #000000;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.research-item-description {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #000000;
+  opacity: 0.75;
+}
+
+@media (max-width: 768px) {
+  .research-list {
+    gap: 32px;
+  }
+  
+  .research-item-title {
+    font-size: 18px;
+  }
+  
+  .research-item-description {
+    font-size: 15px;
+  }
+}

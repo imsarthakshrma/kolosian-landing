@@ -1,0 +1,17 @@
+.philosophy-section {
+  background: #FFFFFF;
+}
+
+.philosophy-content {
+  max-width: 700px;
+}
+
+.philosophy-text {
+  font-family: 'Inter', sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.7;
+  color: #000000;
+  opacity: 0.85;
+  font-style: italic;
+}
